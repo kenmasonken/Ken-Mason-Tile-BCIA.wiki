@@ -1,0 +1,1 @@
+Is your kitchen most important part of your home? If so, then have you done anything to make your kitchen feel special? If not, then install handmade kitchen tiles from Ken Mason Tile/BCIA and experience the spell of our **[handmade kitchen tile](http://kmt-bcia.com/)**. We have a full staff of talented artists ready to accommodate your custom tile & molding requirements.
