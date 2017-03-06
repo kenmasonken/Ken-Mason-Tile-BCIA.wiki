@@ -1,1 +1,0 @@
-Looking for a decorative material that adds the feel of royal in your home? Then, how about **[handmade pavers](http://kmt-bcia.com/2-col-clay-terra-javi-s-felipe-patina-ii/)**! Join your hands with Ken Mason Tile/BCIA and experience the spell of our handmade pavers. We have a full staff of talented artists ready to accommodate your custom tile & molding requirements.
